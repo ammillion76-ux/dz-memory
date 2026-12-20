@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DZ Memory image prompts</title>
+<meta name="claude:search" content="A list of AI image-generation prompts for every picture on the DZ Memory landing page, one card per image with its file name, size, reference picture and a Copy button. Dark emerald and gold style. Prompt sheet, shot list, product photography brief.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600&family=Instrument+Serif:ital@1&family=Instrument+Sans:wght@400;600&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0d130f;--panel:#151e17;--ink:#f2e9d8;--soft:#b8ae98;--gold:#cfa95e;--line:rgba(242,233,216,.14)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans Arabic","Instrument Sans",sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,5vw,64px) max(5vw,16px)}
+.wrap{max-width:1100px;margin-inline:auto}
+h1{font:italic 400 clamp(36px,5vw,56px)/1.05 "Instrument Serif",serif;margin:0 0 12px}
+h2{font-size:22px;margin:40px 0 14px;color:var(--gold)}
+p{max-width:70ch;margin:0 0 12px;color:var(--soft)}
+ol{color:var(--soft);padding-inline-start:20px;margin:0 0 16px}
+.style{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;margin:18px 0}
+.style b{color:var(--gold)}
+code,.pr{direction:ltr;text-align:left;font:14px/1.6 "Instrument Sans",sans-serif}
+.pr{display:block;background:#0a0f0c;border:1px solid var(--line);border-radius:8px;padding:12px;color:#e9e0cd;margin:10px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;display:flex;flex-direction:column}
+.card h3{margin:0;font-size:18px}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.meta span{font-size:13px;border:1px solid var(--line);border-radius:20px;padding:2px 10px;color:var(--soft)}
+.meta span.f{color:var(--gold);border-color:var(--gold);direction:ltr}
+.ref{font-size:14px;color:var(--soft);margin-top:auto}
+button{min-height:44px;border-radius:999px;border:1px solid var(--gold);background:var(--gold);color:#1a140a;font:600 15px inherit;font-family:inherit;padding:0 20px;cursor:pointer;margin-top:10px}
+button.ghost{background:none;color:var(--ink)}
+button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.top{display:flex;gap:10px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<main class="band"><div class="wrap">
+<h1>DZ Memory · Image prompts</h1>
+<p>الصور الـ11 المتبقية فقط من قائمة المنتجات الـ15 (الألبوم، علب الملصقات، صندوق Signature وعلب المدن جاهزة). ولّد كل صورة وحدها، ثم احفظها <b>باسم الملف نفسه</b> المكتوب في البطاقة وأرسلها لي، وسأضعها مكان الصورة المقصوصة.</p>
+<ol>
+<li>اضغط "نسخ" فيُنسخ البرومبت مع فقرة الأسلوب الموحّد، لتبقى كل الصور متناسقة مع الصفحة.</li>
+<li>أرفق مع كل برومبت <b>الصورة المرجعية</b> المذكورة (رقمها حسب ترتيب الصور التي أرسلتها لي)، حتى يحافظ المولّد على شكل منتجك وشعارك.</li>
+<li>المولّدات تُخطئ غالباً في كتابة النصوص والشعارات. إن ظهر الشعار مشوّهاً، اطلب "no text" وسأضيف الشعار الحقيقي فوق الصورة إذا لزم.</li>
+<li>إن كان المولّد يسمح، اختر أعلى جودة (High / Ultra)، ثم كبّر الصورة (Upscale ×2). ولّد 3–4 نسخ لكل برومبت واختر الأفضل.</li>
+<li>استعمل المقاس المذكور: 4:5 للمنتجات، و2:3 لعلب الولايات، و16:9 للواجهة.</li>
+</ol>
+<div class="style"><b>Style block</b> (يُضاف تلقائياً عند النسخ)<span class="pr" id="sty"></span></div>
+<div class="top"><button type="button" id="all">نسخ كل البرومبتات</button><span id="ok" aria-live="polite" style="align-self:center;color:var(--gold)"></span></div>
+<div id="out"></div>
+<p style="margin-top:30px;font-size:14px">أرقام الصور المرجعية: 1 عوالم DZ Memory والفئات · 2 ألبوم وحقيبة وكرة ثلجية · 3 الملصق السياحي العمودي · 4 القميص والقبعة والكوب · 5 الكتب والخريطة والرزنامة · 6 كتب وخريطة 2 · 7 و8 Culture Patrimoine Élégance · 9 القفطان المخملي · 10 Maison du Patrimoine · 11 أكياس وعلب الهدايا · 12 Collection Signature · 13–15 الملصقات · 16 علب الملصقات (58) · 17 علب الـ69 ولاية · 18 الألبوم المفتوح · 19 DZ Heritage المجوهرات.</p>
+</div></main>
+<script>
+{
+const STYLE='Photorealistic luxury still-life photography for a premium Algerian heritage brand, high-end catalogue quality (in the spirit of Hermès and Cartier campaigns). Shot on a medium-format camera, 100mm lens, f/8, ultra-sharp focus across the whole product, 8K detail, visible real material textures (velvet pile, brushed metal, glaze, embroidery threads, paper grain). Low-key lighting: large soft key light from upper left, warm golden rim light from behind right (3200K) tracing the edges, gentle fill, deep velvety shadows. Seamless deep emerald-black background (#0d130f) with a faint out-of-focus warm lantern bokeh. Product sits on dark walnut wood or deep green velvet with a soft natural reflection and contact shadow. Palette: emerald green, antique gold, ivory cream, small Algerian red accents. Product centred, filling about 70 percent of the frame, nothing cropped, clean breathing room. Negative: no text, no letters, no watermark, no distorted logo, no extra or duplicated objects, no clutter, no people or hands, no plastic or CGI look, no oversaturation, no white background, no warped geometry.';
+document.getElementById('sty').textContent=STYLE;
+const G=[
+['الواجهة والصور الكبيرة',[
+['hero.webp','صورة الواجهة','16:9 · 1920×1080','9 + 10','Cinematic wide interior photograph, golden hour, inside a grand Moorish palace hall in the Algiers Casbah: carved white plaster arches with intricate arabesque stucco, zellige tile dado in green, blue and ochre. On the left, a tall open arch frames a sunlit view of Maqam Echahid rising above the white houses of Algiers and the blue bay. Warm sunlight pours through the arch in visible volumetric rays and dust, lighting a curated still life on a red Kabyle carpet: a mannequin wearing a deep emerald velvet karakou with dense gold fetla embroidery, a glowing pierced brass lantern, a hand-painted blue and green ceramic plate on a stand, a silver Kabyle necklace with coral and enamel, a woven esparto basket with red, green and white tassels, a gold engraved teapot with painted tea glasses on a brass tray, and a small ivory Maqam Echahid model. The right 40 percent of the frame stays dark, calm and empty (shadowed carved arches with faint lantern glow) as clean space for a headline. Rich contrast, deep shadows, warm gold highlights, magazine-cover quality, shot on a full-frame camera, 35mm lens, f/5.6.'],
+['arch-maqam.webp','مقام الشهيد من القوس','4:5 · 1080×1350','10','Photograph taken from inside a dark palace, looking through an ornate horseshoe arch carved with fine arabesque stucco and framed by green and gold zellige. Through the arch, Maqam Echahid stands tall and sharp on its hill against a deep blue sky with soft clouds, white Casbah houses and palm trees cascading below, golden afternoon sun. Strong contrast between the dark carved frame and the bright view, crisp architecture, no distortion, 24mm lens, f/8.'],
+['album.webp','ألبوم الأسبوع','4:5 · 1080×1350','17 + 18','Hero product shot of a thick premium collector album standing upright at a slight three-quarter angle: deep emerald green leather-bound cover with a padded feel, embossed antique-gold arabesque corners and border, a gold foil emblem at the top, and in the centre a raised map of Algeria composed of many tiny glossy photo tiles of landmarks, edged with a gold line. Visible stitching on the spine, gilded page edges catching the rim light.'],
+['albumopen.webp','الألبوم مفتوحاً','4:3 · 1600×1200','18','Overhead three-quarter view of a large collector album lying open on a dark walnut table. Left page: richly illustrated Algerian landmarks in watercolour (Constantine bridge, a Tlemcen minaret, a Roman arch). Right page: an empty ivory map of Algeria divided into 69 wilaya shapes outlined in thin embossed gold, framed by a green and gold arabesque border. In front, six glossy die-cut stickers of landmarks with white borders, one sticker being half placed on the map. Soft warm light raking across the paper, visible paper texture and slight page curvature.'],
+['signature.webp','علب Collection Signature','4:5 · 1080×1350','12','Four tall rectangular luxury boxes standing in a gentle arc, matte dark emerald card with raised antique-gold arabesque frames and foil edges. Each box has an arched window with a vivid painted city scene: Maqam Echahid over Algiers, the Sidi M\'Cid suspension bridge in Constantine, the Santa Cruz fort above the sea in Oran, the Mansourah minaret in Tlemcen. Gold foil catching warm rim light, crisp edges, perfect symmetry.'],
+['coffret.webp','صندوق Signature المخملي','4:5 · 1080×1350','12','A large open luxury keepsake chest, exterior in deep emerald velvet with hand-embroidered gold arabesque borders and a brass clasp, lid open at 100 degrees showing an ivory satin lining. Inside three velvet-lined compartments: a folded gold-embroidered velvet textile, a silver Kabyle necklace with red coral stones, and a small hexagonal blue and green zellige box topped with a tiny ivory Maqam Echahid. Three-quarter view from slightly above, jasmine blossoms beside the chest.']]],
+['علب ملصقات الولايات',[
+['w-alger.webp','علبة الجزائر العاصمة','2:3 · 1024×1536','16 + 17','Front-facing packshot of one sticker pack box standing perfectly upright, centred, sharp: matte dark emerald card with an antique-gold arabesque border, a die-cut hang tab with a hole at the top, and a large arched window showing a vivid illustration of Maqam Echahid above Algiers bay under a blue sky. A gold ribbon banner across the bottom. Clean symmetrical composition, slight reflection on the surface below.'],
+['w-oran.webp','علبة وهران','2:3 · 1024×1536','16 + 17','Front-facing packshot of one sticker pack box standing perfectly upright, centred, sharp: matte dark emerald card with an antique-gold arabesque border, a die-cut hang tab, and a large arched window showing a vivid illustration of the Santa Cruz fort and chapel on the mountain above the blue Mediterranean and the port of Oran. A gold ribbon banner across the bottom. Clean symmetrical composition, slight reflection below.'],
+['w-constantine.webp','علبة قسنطينة','2:3 · 1024×1536','16 + 17','Front-facing packshot of one sticker pack box standing perfectly upright, centred, sharp: matte dark emerald card with an antique-gold arabesque border, a die-cut hang tab, and a large arched window showing a vivid illustration of the Sidi M\'Cid suspension bridge spanning the deep Rhumel gorge with the old city on the cliff. A gold ribbon banner across the bottom. Clean symmetrical composition, slight reflection below.'],
+['w-tlemcen.webp','علبة تلمسان','2:3 · 1024×1536','16 + 17','Front-facing packshot of one sticker pack box standing perfectly upright, centred, sharp: matte dark emerald card with an antique-gold arabesque border, a die-cut hang tab, and a large arched window showing a vivid illustration of the Mansourah minaret and Andalusian horseshoe arches of Tlemcen in warm stone. A gold ribbon banner across the bottom. Clean symmetrical composition, slight reflection below.'],
+['w-bejaia.webp','علبة بجاية','2:3 · 1024×1536','16 + 17','Front-facing packshot of one sticker pack box standing perfectly upright, centred, sharp: matte dark emerald card with an antique-gold arabesque border, a die-cut hang tab, and a large arched window showing a vivid illustration of green mountains dropping into turquoise sea, Yemma Gouraya peak and the Cap Carbon lighthouse of Béjaïa. A gold ribbon banner across the bottom. Clean symmetrical composition, slight reflection below.'],
+['w-annaba.webp','علبة عنابة','2:3 · 1024×1536','16 + 17','Front-facing packshot of one sticker pack box standing perfectly upright, centred, sharp: matte dark emerald card with an antique-gold arabesque border, a die-cut hang tab, and a large arched window showing a vivid illustration of the Basilica of Saint Augustine on its hill among palm trees in Annaba. A gold ribbon banner across the bottom. Clean symmetrical composition, slight reflection below.']]],
+['الموضة',[
+['tshirt.webp','القميص','4:5 · 1080×1350','4','Premium heavyweight ivory cotton T-shirt hanging on a dark walnut wooden hanger, perfectly pressed, front view. Printed across the lower front: a soft watercolour scene of a Roman triumphal arch, a minaret and palm trees in gold, ochre and green. One sleeve has a woven green and gold zellige band. Small brand emblem on the chest from the reference. Visible cotton knit texture and natural fabric folds.'],
+['cap.webp','قبعة الزليج','4:5 · 1080×1350','4','Deep emerald green six-panel baseball cap in brushed cotton twill, three-quarter view resting on a rough beige stone block. Front: raised gold 3D embroidered brand emblem from the reference. Side panel printed with a fine gold zellige pattern, thin gold piping along the curved brim. Visible stitching and thread sheen.'],
+['tote.webp','حقيبة القماش','4:5 · 1080×1350','4','Thick natural ivory canvas tote bag standing upright, front view, with long dark emerald cotton handles. Printed with a watercolour panorama of Algerian landmarks and the brand emblem from the reference, plus a vertical green and gold zellige stripe on one side. Visible canvas weave, slight natural slouch, crisp print.'],
+['scarf.webp','الوشاح','4:5 · 1080×1350','4','Luxurious silk-twill scarf elegantly draped and softly folded over a dark velvet stand, long cream knotted fringe cascading down. Print: emerald and gold zellige borders framing a watercolour Roman arch and palm trees on an ivory ground. Silky sheen catching the golden rim light, flowing folds.'],
+['karakou.webp','القفطان والكاراكو','4:5 · 1080×1350','9','Traditional Algiers karakou on a vintage linen dress-form, front view: fitted deep emerald silk-velvet jacket covered in dense raised gold fetla and majboud embroidery with swirling floral arabesques, matching gold-embroidered belt. Rich velvet pile with light falloff, every gold thread crisp. A glowing brass lantern softly blurred behind.'],
+['basket.webp','القفة','4:5 · 1080×1350','7','Handwoven esparto straw basket (couffin), three-quarter view, tightly woven natural straw with a woven red, green and black Amazigh diamond pattern band, rolled straw handles, and a row of red, green and white wool pompom tassels. Visible straw fibres and handmade irregularity.'],
+['handbag.webp','حقيبة اليد','4:5 · 1080×1350','1','Elegant structured ivory leather top-handle handbag, three-quarter view, fine pebbled leather, gold hardware and a gold chain holding a round engraved medallion with the map of Algeria. A folded red and green Berber woven textile beside it. Visible leather grain and stitching.']]],
+['مجوهرات DZ Heritage',[
+['necklace.webp','العقد','4:5 · 1080×1350','19','Traditional Kabyle silver necklace displayed on an ivory linen jewellery bust: layered silver filigree medallions set with red coral cabochons, green and yellow cloisonné enamel, hanging silver coin and drop charms. Macro sharpness on the filigree, sparkling highlights on the silver.'],
+['earrings.webp','الأقراط','4:5 · 1080×1350','19','A pair of long silver filigree chandelier earrings with red coral and green enamel, hanging from a small ivory linen display stand, close-up macro, perfectly symmetrical pair, glints on the metal.'],
+['bracelets.webp','الأساور','4:5 · 1080×1350','19','A stack of five enamelled bangles on a dark green velvet bracelet roll, each with a different regional geometric pattern in red, green, ivory and gold, one bangle with a small dangling charm. Macro detail of the enamel and gold edges.'],
+['cuff.webp','المقياس الفضي','4:5 · 1080×1350','1','A wide Kabyle silver cuff bracelet (amechloukh style) standing on a small dark green velvet pedestal, intricate filigree and granulation, inset red coral and green and blue enamel. Macro close-up, crisp metal detail, soft reflections.'],
+['rings.webp','الخواتم','4:5 · 1080×1350','19','Three traditional silver rings arranged in a small triangle on dark green velvet: one with a large red coral, one with green enamel and filigree, one engraved with a zellige star. Extreme macro, shallow but sharp focus on the front ring, glints of light.'],
+['brooches.webp','الدبابيس','4:5 · 1080×1350','19','Two artistic gold brooches lying on dark green velvet: one shaped as an eight-pointed zellige star in red and green enamel with gold outlines, one round gold medallion with a raised silhouette of Maqam Echahid. Macro, crisp enamel, polished gold.'],
+['keychains.webp','الميداليات','4:5 · 1080×1350','19','Two premium metal keychains hanging from a brass ring on a small stand: one shaped as the map of Algeria with the green, white and red flag in enamel, one round black enamel medallion with a gold Maqam Echahid emblem. Macro, polished edges.']]],
+['فن العيش',[
+['mug.webp','كوب المعالم','4:5 · 1080×1350','4','Glossy ivory ceramic mug with a dark emerald handle and inner glaze, three-quarter view with the handle on the right. Wrap-around watercolour print of a Roman arch, a minaret and palm trees with flying birds, a green and gold zellige band at the base, brand emblem from the reference. Steam rising, glossy glaze highlights.'],
+['zmug.webp','كوب الزليج','4:5 · 1080×1350','2','Ceramic mug fully covered in a hand-painted zellige mosaic of cobalt blue, emerald, red and gold, with an ivory cartouche holding the brand emblem from the reference. Three-quarter view on a matching saucer, glossy glaze.'],
+['bottle.webp','قارورة الماء','4:5 · 1080×1350','2','Matte ivory insulated stainless-steel bottle with a brushed silver cap, standing upright, printed with a small green and gold illustration of Maqam Echahid and palm trees and the brand emblem from the reference. Fine condensation droplets, soft reflection.'],
+['candle.webp','الشمعة','4:5 · 1080×1350','2','Luxury scented candle in a thick clear glass tumbler, ivory wax, gold foil label with the brand emblem from the reference, its gold metal lid leaning beside it, lit with a calm flame and soft glow, three white jasmine flowers on the surface.'],
+['diffuser.webp','معطّر الأعواد','4:5 · 1080×1350','2','Heavy black glass reed diffuser bottle with a gold collar and gold label, seven dark rattan reeds fanning out, a few orange blossoms beside it, warm glow behind.'],
+['teaset.webp','طقم الشاي','4:5 · 1080×1350','9','Traditional Algerian tea service on a round engraved brass tray: a gold hammered teapot with a curved spout pouring a thin stream of amber mint tea into one of six painted glasses with red and green gold patterns, fresh mint sprigs, soft steam. Three-quarter view, sparkling metal.'],
+['coaster.webp','قاعدة الزليج','4:5 · 1080×1350','4','Square glazed ceramic coaster with a blue, emerald and gold eight-pointed zellige star pattern, a small painted tea glass of mint tea resting on one corner, 45-degree top view on dark walnut.']]],
+['البيت والديكور',[
+['plate.webp','الصحن المزخرف','4:5 · 1080×1350','9','Large hand-painted ceramic plate standing upright on a small brass stand, intricate radial floral star pattern in cobalt blue, emerald, red and gold on ivory glaze, visible brush strokes and glossy highlights, front view, perfectly round.'],
+['lantern.webp','الفانوس','4:5 · 1080×1350','9','Tall pierced brass Moorish lantern with coloured amber glass panels, glowing warmly from inside, casting intricate star-shaped light patterns across the dark surface and background. Front view, sharp metalwork.'],
+['figurine.webp','مجسّم مقام الشهيد','4:5 · 1080×1350','9','Sculpted ivory resin model of Maqam Echahid with its three palm-leaf towers, finely detailed, on a polished dark wooden base with a small brass plaque, three-quarter view, soft rim light outlining the curves.'],
+['jbox.webp','صندوق الزخرفة','4:5 · 1080×1350','2','Handcrafted wooden jewellery box with green, ivory and gold arabesque marquetry inlay and a brass clasp, lid slightly open revealing a glimpse of silver jewellery on green velvet inside, three-quarter view.']]],
+['التذكارات والجمع',[
+['packs.webp','علب الملصقات معاً','4:5 · 1080×1350','16 + 17','Three sticker pack boxes standing in a staggered row (Algiers, Oran, Constantine), matte dark emerald with gold arabesque borders and arched windows showing their landmarks, a handful of glossy die-cut landmark stickers fanned on the walnut surface in front.'],
+['stickers.webp','الملصقات','4:5 · 1080×1350','14 + 15','Top-down flat lay of nine glossy die-cut vinyl stickers with thick white borders on dark green felt, arranged in a neat 3 by 3 grid: Maqam Echahid, Oran fort, Constantine bridge, Tlemcen arch, Annaba basilica, map of Algeria with the flag, a zellige star, a camel, a hamsa. Soft sheen on the vinyl, slight lift on one corner.'],
+['magnet.webp','المغناطيس','4:5 · 1080×1350','11','Premium souvenir fridge magnet shaped as the map of Algeria, with a raised gold-relief illustration of Maqam Echahid and the white city of Algiers, a small black plaque at the bottom, three-quarter view, crisp relief detail.'],
+['globe.webp','الكرة الثلجية','4:5 · 1080×1350','12','Glass snow globe on a dark emerald and gold base, inside a detailed white Maqam Echahid with tiny green trees, white snow flakes suspended mid-air, perfect glass refraction and highlights, front view.'],
+['postcards.webp','البطاقات البريدية','4:5 · 1080×1350','5','A fanned stack of five glossy postcards on dark walnut, top card sharp: vivid photographs of the Roman arch of Timgad, a white mosque dome, a Tlemcen minaret, the coast of Béjaïa, the Sahara dunes. Slight paper curl, glossy reflections.'],
+['travel.webp','ألبوم رحلتي','4:5 · 1080×1350','14','An open travel scrapbook album with a dark green linen cover, left page a printed photo of Maqam Echahid, right page a neat grid of six glossy landmark stickers with white borders, a gold pen lying across the bottom corner.']]],
+['الثقافة والكتب',[
+['bookhist.webp','كتاب تاريخ وحضارة','4:5 · 1080×1350','5','Thick premium hardcover coffee-table book standing upright at a slight angle, dark emerald cloth cover with antique-gold arabesque corners, a large inset photograph of the Roman arch of Timgad at golden hour, gold foil spine. Visible cloth texture and gilded edges.'],
+['bookpat.webp','كتاب التراث','4:5 · 1080×1350','5','Luxury hardcover book lying at a 30-degree angle on dark walnut, deep green leather-look cover with a gold embossed Moorish horseshoe arch framing a painted blue and white ceramic vase, gold arabesque border, ribbon bookmark peeking out.'],
+['villes.webp','كتاب مدن الجزائر','4:5 · 1080×1350','5','Ivory hardcover photo book standing upright, cover photograph of a white Algerian seaside city with a green mosque dome under a blue sky, thin gold border, matte paper texture.'],
+['map.webp','الخريطة السياحية','4:5 · 1080×1350','5','Unfolded illustrated tourist map of Algeria on aged parchment-tone paper, hand-drawn landmark vignettes across the country (Casbah, Constantine bridge, Timgad, Sahara dunes, Tassili), a gold compass rose, soft fold creases, a brass compass resting on one corner, 45-degree view.'],
+['openbook.webp','الكتاب المصوّر','4:5 · 1080×1350','5','An open illustrated travel book on dark walnut: left page a full-bleed photograph of the Roman ruins of Timgad, right page the bridges of Constantine at sunset, gentle page curve, warm side light across the paper.']]],
+['القرطاسية',[
+['notebook.webp','الدفتر الأخضر','4:5 · 1080×1350','4','Premium A5 hardcover notebook in dark emerald textured leatherette with an elastic closure band, gold foil emblem from the reference on the cover, gold zellige corner details, gilded page edges, a slim green and gold pen lying diagonally beside it.'],
+['spiral.webp','دفتر الحلزون','4:5 · 1080×1350','5','Spiral-bound notebook with gold wire binding, dark green cover illustrated in gold line art with a Roman arch and a minaret, three-quarter view, slightly open cover showing cream pages.'],
+['calendar.webp','رزنامة 2027','4:5 · 1080×1350','5','Standing desk calendar with gold spiral binding and dark green easel base with gold emblem, front page a watercolour of the Tlemcen minaret with palm trees on cream paper, three-quarter view. No readable text.']]],
+['الهدايا والعلب',[
+['giftbag.webp','كيس الهدايا','4:5 · 1080×1350','11','Luxury matte dark emerald paper gift bag with twisted gold rope handles, gold foil Maqam Echahid emblem from the reference, standing upright, folded tissue paper in ivory peeking out of the top.'],
+['giftbox.webp','علبة الهدية','4:5 · 1080×1350','11','Rigid ivory gift box wrapped with a wide dark emerald satin ribbon tied in a full bow, a small ivory brand tag on a gold string, three-quarter view, satin sheen.'],
+['jcase.webp','علبة المجوهرات','4:5 · 1080×1350','11','Open dark emerald velvet jewellery case with ivory satin inner lid, holding a silver filigree pendant necklace with a red coral stone, three white jasmine flowers beside it, three-quarter view.'],
+['pouch.webp','الصرّة','4:5 · 1080×1350','11','Ivory linen drawstring pouch, cinched with gold cords ending in small gold tassels, gold printed emblem from the reference, a green and gold zellige band along the bottom, front view, soft fabric folds.'],
+['tin.webp','العلبة المعدنية','4:5 · 1080×1350','11','Cylindrical dark emerald lacquered tin with a mirror-polished gold lid, gold emblem from the reference and a fine green and gold zellige band around the base, front view, crisp reflections.']]]
+];
+const M={};G.forEach(([,it])=>it.forEach(x=>M[x[0]]=x));
+G.length=0;[['الموضة والمجوهرات',['karakou','necklace','basket']],['فن العيش والديكور',['teaset','plate','lantern']],['التذكارات والجمع',['globe']],['الكتب والقرطاسية',['bookhist','map','notebook']],['الهدايا',['giftbag']]].forEach(([t,f])=>G.push([t,f.map(k=>M[k+'.webp'])]));
+let all='',html='';
+G.forEach(([t,items])=>{html+=`<h2>${t}</h2><div class="grid">`;items.forEach(([f,n,s,r,p],i)=>{const full=p+(/emblem/i.test(p)?'\n\nIf the reference image shows the brand emblem, reproduce it exactly as in the reference, small and crisp.':'')+'\n\n'+STYLE;all+=`### ${f} (${s}, reference picture ${r})\n${full}\n\n`;html+=`<div class="card"><h3>${n}</h3><div class="meta"><span class="f">${f}</span><span>${s}</span></div><span class="pr">${p}</span><div class="ref">الصورة المرجعية: رقم ${r}</div><button type="button" class="ghost" data-p="${encodeURIComponent(full)}">نسخ</button></div>`});html+='</div>'});
+document.getElementById('out').innerHTML=html;
+const ok=document.getElementById('ok');
+const copy=async(t,b)=>{try{await navigator.clipboard.writeText(t);const o=b.textContent;b.textContent='تم النسخ ✓';setTimeout(()=>b.textContent=o,1500)}catch(e){ok.textContent='تعذّر النسخ، حدّد النص وانسخه يدوياً.'}};
+document.getElementById('out').addEventListener('click',e=>{const b=e.target.closest('button');if(b)copy(decodeURIComponent(b.dataset.p),b)});
+document.getElementById('all').addEventListener('click',e=>copy(all,e.target));
+}
+</script>
+</body>
+</html>
